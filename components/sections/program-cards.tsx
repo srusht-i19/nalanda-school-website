@@ -39,6 +39,13 @@ export function ProgramCards() {
           </Link>
         ))}
       </div>
+      <div className="mx-auto mt-10 max-w-[900px]">
+        <ImageFrame
+          src="/images/gallery/nalanda-building-2.webp"
+          alt="The Nalanda Campus school building"
+          ratio="16/9"
+        />
+      </div>
     </Section>
   );
 }

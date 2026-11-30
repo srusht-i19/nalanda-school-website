@@ -1,3 +1,4 @@
+import { HomeContact } from "@/components/sections/home-contact";
 import { CampusStrip } from "@/components/sections/campus-strip";
 import { CtaBand } from "@/components/sections/cta-band";
 import { EventsList } from "@/components/sections/events-list";
@@ -12,6 +13,7 @@ export default function Home() {
     <>
       <HomeHero />
       <StatsStrip />
+      <HomeContact />
       <WhyUs />
       <ProgramCards />
       <CampusStrip />
