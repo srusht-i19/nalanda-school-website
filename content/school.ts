@@ -8,6 +8,7 @@ export const school = {
   session: "2027–28",
 
   phone: "+91 95799 23959",
+  phone2: "+91 93095 18141",
   email: "fortianagalapark@gmail.com",
   email2: "nalandainfo2022@gmail.com", // TODO: confirm which email is the main one
   address: {
@@ -17,8 +18,13 @@ export const school = {
     pin: "416003",
   },
   hours: [
-    { days: "Mon–Fri", time: "8:00–16:00" },
-    { days: "Sat", time: "9:00–13:00" },
+    { days: "Monday to Friday", time: "8:30 AM – 4:00 PM" },
+    { days: "Saturday", time: "8:30 AM – 2:00 PM" },
+  ],
+  schoolHours: [
+    { days: "Monday to Friday", time: "9:00 AM – 3:15 PM" },
+    { days: "1st and 3rd Saturday", time: "9:00 AM – 12:50 PM" },
+    { days: "2nd and 4th Saturday", time: "Holiday" },
   ],
   social: [
     { label: "Facebook", href: "https://www.facebook.com/share/1CRyeM8WNk/" },

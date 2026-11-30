@@ -4,7 +4,7 @@ import { ImageFrame } from "@/components/ui/image-frame";
 import { home } from "@/content/home";
 
 const pillars = [
-  { title: "Brain", text: "Robotics, coding and curious classrooms" },
+  { title: "Brain", text: "Curious minds, from academics to robotics" },
   { title: "Body", text: "Sports, dance and healthy habits" },
   { title: "Soul", text: "Yoga, meditation and strong values" },
 ];

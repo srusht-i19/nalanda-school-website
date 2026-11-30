@@ -1,34 +1,48 @@
 export type IconName = "users" | "book" | "bot" | "trophy";
 
-type WhyCard = { icon: IconName; title: string; text: string };
+type WhyCard = {
+  icon: IconName;
+  title: string;
+  text: string;
+  image: string;
+  alt: string;
+};
 
+// TODO: replace these photos with the new orange-uniform photos
 const whyCards: WhyCard[] = [
   {
     icon: "users",
     title: "Student-centred teaching",
-    text: "Children learn through exploration, discussion, projects and hands-on activities, guided by teachers who act as mentors.",
+    text: "Learning through exploration, projects and hands-on activities.",
+    image: "/images/gallery/story-telling-group.webp",
+    alt: "Children learning with their teacher",
   },
-
   {
     icon: "book",
     title: "Learning for life",
-    text: "Six learning domains: Communication, Finance, Logic, Soul, Body and Life Skills.",
+    text: "Six learning domains that build real-world skills.",
+    image: "/images/gallery/photo-26.webp",
+    alt: "Students in the lab",
   },
   {
     icon: "bot",
     title: "Clubs and skill labs",
-    text: "Robotics, pottery and carpentry, heritage, food and mood, dance, public speaking and more.",
+    text: "Robotics, pottery, heritage, dance and more.",
+    image: "/images/gallery/ganesh-clay-colourful.webp",
+    alt: "Children at a clay activity",
   },
   {
     icon: "trophy",
     title: "Sports and fitness",
-    text: "Rope Mallakhamb, skating, basketball, netball, football, cricket and other age-appropriate games.",
+    text: "Rope Mallakhamb, skating, basketball, cricket and more.",
+    image: "/images/gallery/sports-meet-race.webp",
+    alt: "Children at the sports meet",
   },
 ];
 
 export const home = {
   hero: {
-    eyebrow: "Pre-Primary, Primary and Secondary sections · Kolhapur",
+    eyebrow: "CBSE-affiliated school · Kolhapur",
     title: "Little Learners, Big Dreams, Global Citizens!",
     lead: "A joyful and enriching learning environment where children are encouraged to explore, question, create and grow.",
     check: "Nurturing the Brain. Strengthening the Body. Inspiring the Soul.",

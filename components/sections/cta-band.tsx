@@ -26,6 +26,12 @@ export function CtaBand({
           <LinkButton href={phoneHref} variant="outline-light">
             Call {school.phone}
           </LinkButton>
+          <LinkButton
+            href={`tel:${school.phone2.replace(/[^+\d]/g, "")}`}
+            variant="outline-light"
+          >
+            Call {school.phone2}
+          </LinkButton>
         </div>
       </div>
     </Section>

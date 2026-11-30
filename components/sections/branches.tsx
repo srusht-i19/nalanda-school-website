@@ -9,11 +9,6 @@ export function Branches() {
       <p className="font-heading text-primary mt-4 text-xl font-bold">
         {b.tagline}
       </p>
-      <div className="text-muted-foreground mt-4 max-w-[820px] space-y-3 text-lg">
-        {b.paragraphs.map((p) => (
-          <p key={p}>{p}</p>
-        ))}
-      </div>
       <div className="mt-10 grid gap-6 min-[900px]:grid-cols-2">
         {branches.map((br) => (
           <div
@@ -32,13 +27,9 @@ export function Branches() {
                 </span>
               ))}
             </p>
-            <p className="text-muted-foreground mt-3 text-[15px]">{br.text}</p>
           </div>
         ))}
       </div>
-      <p className="text-muted-foreground mt-8 max-w-[820px] text-lg">
-        {b.common}
-      </p>
     </Section>
   );
 }

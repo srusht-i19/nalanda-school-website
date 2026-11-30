@@ -312,7 +312,7 @@ export function EnquiryForm({
           className="rounded-xl bg-red-50 p-4 text-sm text-red-800"
         >
           Sorry, we could not send your message. Please try again, or call us on{" "}
-          {school.phone}.
+          {school.phone} or {school.phone2}.
         </p>
       )}
 

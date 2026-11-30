@@ -52,7 +52,6 @@ function socialLinks(): { label: string; href: string }[] {
 }
 
 export default function ContactPage() {
-  const phoneHref = `tel:${school.phone.replace(/\s/g, "")}`;
   const emailHref = `mailto:${school.email}`;
   const social = socialLinks();
   const cardClass = "rounded-card border border-line bg-surface-2 p-6";
@@ -82,11 +81,16 @@ export default function ContactPage() {
           </div>
           <div className={cardClass}>
             <h3 className="text-lg">Phone</h3>
-            <p className="mt-2">
-              <a href={phoneHref} className={linkClass}>
-                {school.phone}
-              </a>
-            </p>
+            {[school.phone, school.phone2].map((n) => (
+              <p key={n} className="mt-2">
+                <a
+                  href={`tel:${n.replace(/[^+\d]/g, "")}`}
+                  className={linkClass}
+                >
+                  {n}
+                </a>
+              </p>
+            ))}
           </div>
           <div className={cardClass}>
             <h3 className="text-lg">Email</h3>
@@ -99,6 +103,12 @@ export default function ContactPage() {
           <div className={cardClass}>
             <h3 className="text-lg">Office hours</h3>
             {lines(school.hours, ": ").map((l) => (
+              <p key={l} className="text-muted-foreground mt-2">
+                {l}
+              </p>
+            ))}
+            <h3 className="mt-5 text-lg">School hours</h3>
+            {lines(school.schoolHours, ": ").map((l) => (
               <p key={l} className="text-muted-foreground mt-2">
                 {l}
               </p>

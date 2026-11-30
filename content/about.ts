@@ -10,8 +10,7 @@ export const about = {
     // TODO: add the school's history (founding year, founders) once the school sends it
     paragraphs: [
       "Located in the heart of the city, FIA – The Nalanda Campus provides a joyful and enriching learning environment where children are encouraged to explore, question, create and grow.",
-      "Our primary section lays strong foundations for lifelong learning by combining academic excellence with creativity, values, practical experiences and the all-round development of every child.",
-      "We believe that childhood is a beautiful journey of discovery. Through meaningful learning experiences, we help every child develop confidence, curiosity, independence and a love for learning.",
+      "Our approach nurtures the Brain, Body and Soul of every child, with learning that goes beyond the classroom.",
     ],
     imageAlt: "Placeholder photo: the Nalanda campus",
   },
