@@ -26,25 +26,13 @@ export function AboutExtra() {
           </div>
           <div className={card}>
             <h3 className="text-2xl">{x.visionMission.missionTitle}</h3>
-            <p className="text-muted-foreground mt-4">
-              {x.visionMission.mission}
-            </p>
-            <p className="mt-4 font-semibold">{x.visionMission.missionLead}</p>
-            <ul className="text-muted-foreground mt-3 space-y-2">
-              {x.visionMission.missionPoints.map((m) => (
-                <li key={m} className="flex gap-3">
-                  <span aria-hidden="true" className="text-accent-text mt-1">
-                    ✓
-                  </span>
-                  <span>{m}</span>
-                </li>
+            <div className="text-muted-foreground mt-4 space-y-3">
+              {x.visionMission.mission.map((p) => (
+                <p key={p}>{p}</p>
               ))}
-            </ul>
+            </div>
           </div>
         </div>
-        <p className="text-muted-foreground mt-8 max-w-[820px] text-lg">
-          {x.visionMission.closing}
-        </p>
       </Section>
 
       {/* Philosophy */}

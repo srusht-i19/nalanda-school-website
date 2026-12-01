@@ -7,6 +7,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { academics } from "@/content/academics";
 import { school } from "@/content/school";
 import { PrePrimary } from "@/components/sections/pre-primary";
+import { prePrimary } from "@/content/pre-primary";
 
 export const metadata: Metadata = {
   title: "Academics",
@@ -22,30 +23,6 @@ export default function AcademicsPage() {
         title={academics.hero.title}
         lead={academics.hero.lead}
       />
-
-      {/* Curriculum overview */}
-      <Section className="pt-8 min-[900px]:pt-12">
-        <SectionHeading
-          eyebrow={academics.intro.eyebrow}
-          title={academics.intro.title}
-        />
-        <p className="text-muted-foreground mt-6 max-w-[820px] text-lg">
-          The six domains converge to deliver a balanced, immersive, and
-          transformative educational experience. By synergizing communication,
-          financial literacy, logical reasoning, creative expression, physical
-          development, and life skills, Nalanda endeavours to prepare students
-          not merely for academic success, but for a purposeful and accomplished
-          life beyond the classroom.
-        </p>
-        <p className="bg-surface text-ink mt-4 inline-block rounded-full px-4 py-1.5 text-sm font-semibold">
-          {academics.intro.board}
-        </p>
-        <div className="text-muted-foreground mt-6 max-w-[760px] space-y-4 text-lg">
-          {academics.intro.paragraphs.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-        </div>
-      </Section>
 
       {/* Stage tabs */}
       <Section tone="white">
@@ -87,6 +64,23 @@ export default function AcademicsPage() {
                 <p className="text-muted-foreground mt-2 max-w-[680px]">
                   {s.approach}
                 </p>
+                {s.id.includes("pre") && (
+                  <>
+                    <h4 className="text-ink mt-6 font-semibold">
+                      Our five studios
+                    </h4>
+                    <ul className="mt-2 flex flex-wrap gap-2">
+                      {prePrimary.studios.items.map((st) => (
+                        <li
+                          key={st.label}
+                          className="border-line bg-surface-2 rounded-full border px-3 py-1 text-sm"
+                        >
+                          {st.label}
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
               </div>
             </TabsContent>
           ))}
@@ -128,8 +122,8 @@ export default function AcademicsPage() {
         </div>
       </Section>
 
-      <CtaBand />
       <PrePrimary />
+      <CtaBand />
     </>
   );
 }

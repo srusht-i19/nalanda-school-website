@@ -10,7 +10,7 @@ export const faculty: Leader[] = [
   {
     id: "principal",
     name: "Mrs. Shilpa Vankudre",
-    role: "Principal",
+    role: "Principal, The Nalanda Campus School",
     bio: "Placeholder bio.",
   },
 ];

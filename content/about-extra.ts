@@ -4,24 +4,16 @@ export const aboutExtra = {
     title: "Our Vision and Mission",
     visionTitle: "Our Vision",
     vision: [
-      "To reimagine education as a transformative journey that transcends conventional learning. At Nalanda, we envision a vibrant educational landscape where young minds flourish in an environment that harmoniously balances intellectual growth, physical wellness, and emotional well-being.",
-      "We aspire to empower every child to discover their unique strengths, cultivate innate curiosity, express ideas with clarity and confidence, and develop the resilience to navigate future challenges. Our vision is to render learning purposeful, experiential, and intrinsically connected to the real world.",
+      // TODO: the printed page reads "where education goes flourish". Confirm the exact wording.
+      "At Nalanda, we dream of a world where education goes flourish in a nurturing environment that balances intellect, physical health, and emotional well-being. Our vision is to create confident thinkers, compassionate leaders, creative innovators, and ethical individuals who contribute positively to society. Through experiential learning, strong values, and meaningful relationships, we strive to prepare students not only for academic success but also for a fulfilling and purposeful life.",
+      "At The Nalanda Campus, we aspire to inspire young minds to think independently, act responsibly, embrace diversity, and face future challenges with courage, resilience, and integrity.",
     ],
     missionTitle: "Our Mission",
-    mission:
-      "Our mission is to redefine early childhood to Grade 10 education through a progressive, activity-based, and child-centric curriculum that stimulates the intellect, strengthens the physique, and nurtures the spirit.",
-    missionLead: "This mission is driven by our commitment to:",
-    missionPoints: [
-      "Ignite curiosity, creativity, critical observation, and independent thought.",
-      "Facilitate experiential and application-oriented learning that connects knowledge with real-life contexts.",
-      "Promote physical fitness, sportsmanship, and the adoption of a healthy and active lifestyle.",
-      "Foster emotional intelligence, positive behaviour, self-discipline, integrity, and mutual respect.",
-      "Cultivate effective communication, collaborative spirit, leadership acumen, and problem-solving capabilities.",
-      "Provide diverse platforms through clubs, sports, and skill-development programmes to help students unearth and hone their innate talents and interests.",
-      "Ensure comprehensive and balanced development of every learner through an integrated educational framework.",
+    // TODO: confirm "Grade 12" (the earlier Word file said Grade 10)
+    mission: [
+      "Our mission is simple yet profound: to revolutionize early childhood and Grade 12 education through an engaging, activity-based curriculum that stimulates the brain, strengthens the body, and nurtures the soul. We are committed to providing a safe, inclusive, and inspiring learning environment where every child is encouraged to explore, question, create, and grow. Through innovative teaching practices, experiential learning, and strong value-based education, we strive to develop confident learners, critical thinkers, and compassionate individuals.",
+      "At The Nalanda Campus, we nurture young minds to become lifelong learners, responsible citizens, and future leaders who contribute positively to society and make a meaningful difference in the world.",
     ],
-    closing:
-      "At Nalanda, our vision and mission serve as the guiding principles in our pursuit of nurturing knowledgeable, confident, compassionate, and globally competent individuals prepared to lead with purpose and responsibility.",
   },
 
   philosophy: {

@@ -31,7 +31,13 @@ export const about = {
     title: "A message from our principal.",
     // TODO: replace with the principal's own message (150–300 words)
     paragraphs: [
-      "Placeholder: the principal's message will be provided by the school.",
+      "Dear Students and Parents,",
+      "The world our children will graduate into will look very different from the one we see today. By the time this generation steps into their careers, entire industries will have been reshaped by technologies we are only beginning to understand. Jobs that don't yet exist will become common. Jobs that seem secure today may disappear. What won't change is this: the world will always need people who can think clearly, adapt quickly, and act with integrity.",
+      "That is what we are building at Nalanda — not just students who perform well in examinations, but individuals equipped for a future that will demand far more than knowledge alone. Machines will calculate, search, and even create. What they cannot replace is human judgment, human curiosity, and human connection. A child's ability to ask the right questions will matter more than their ability to memorise answers. Their ability to work with others, to lead with empathy, and to stay grounded amid constant change will define their success far more than any single skill learned in a classroom today.",
+      "This is why we push our children to think, not just to score. Why we want them to fail, adjust, and try again — because resilience will be the currency of the next fifteen years, not certainty. Why we care as much about who they are becoming as what they are achieving.",
+      "To our parents: we ask you to walk this journey with us. Encourage curiosity at home as much as we do in school. Celebrate effort, not just results. The children who will thrive in the years ahead won't be the ones with the most information — they will be the ones with the clearest thinking and the strongest character. Building that takes both of us.",
+      "We are proud to walk this journey with every family in our Nalanda community.",
+      "With warm regards and best wishes,",
     ],
   },
 

@@ -47,21 +47,6 @@ export default function AboutPage() {
         </div>
       </Section>{" "}
       <AboutExtra />
-      {/* Vision and mission */}
-      <Section tone="white">
-        <SectionHeading
-          eyebrow={about.beliefs.eyebrow}
-          title={about.beliefs.title}
-        />
-        <div className="mt-10 grid gap-6 min-[900px]:grid-cols-2">
-          {[about.vision, about.mission].map((b) => (
-            <div key={b.label} className="rounded-card bg-surface p-8">
-              <h3>{b.label}</h3>
-              <p className="text-muted-foreground mt-3 text-lg">{b.text}</p>
-            </div>
-          ))}
-        </div>
-      </Section>
       {/* Principal's message */}
       <Section>
         <div className="grid items-start gap-10 min-[900px]:grid-cols-[360px_1fr] min-[900px]:gap-14">
