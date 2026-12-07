@@ -8,43 +8,25 @@ export const campusPage = {
     eyebrow: "Our facilities",
     title: "Everything a growing child needs.",
   },
-  // TODO: replace with real facility details and photos from the school
   facilities: [
-    /*{
-      id: "classrooms",
-      title: "Classrooms",
-      text: "Placeholder: bright, well-equipped classrooms.",
-    },*/
-
     {
       id: "labs",
-      title: "Innovation lab",
-      text: "A hands-on lab where students explore ideas such as AR/VR, 3D printing and technology projects.",
-      src: "/images/gallery/photo-26.webp",
+      title: "Robotics and computer labs",
+      text: "Hands-on labs where students explore coding, robotics and technology projects.",
+      src: "/images/gallery/robotics-4.webp",
     },
     {
       id: "sports",
       title: "Sports",
-      text: "An open school ground for obstacle courses, running games and team sports.",
-      src: "/images/gallery/photo-01.webp",
+      text: "A school court and ground for basketball, running games and team sports.",
+      src: "/images/gallery/sports-basketball.webp",
     },
     {
       id: "arts",
       title: "Arts and activity rooms",
-      text: "Spaces for art, pottery and creative workshops with visiting artists.",
-      src: "/images/gallery/photo-33.webp",
+      text: "Spaces for art, pottery and creative workshops.",
+      src: "/images/gallery/pottery-1.webp",
     },
-    /*{
-      id: "library",
-      title: "Library",
-      text: "Placeholder: a quiet reading space with age-appropriate books.",
-    },
-
-    {
-      id: "transport",
-      title: "Transport",
-      text: "Placeholder: school transport details.",
-    },*/
   ],
   safety: {
     eyebrow: "Safety and security",

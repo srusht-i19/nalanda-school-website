@@ -20,7 +20,7 @@ export const programs: Program[] = [
     subjects: [],
     outcome:
       "Children develop essential skills, creativity, curiosity, and confidence.",
-    image: "/images/gallery/photo-01.webp",
+    image: "/images/gallery/fruit-break-4.webp",
   },
   {
     id: "primary",
@@ -32,7 +32,7 @@ export const programs: Program[] = [
     subjects: [],
     outcome:
       "Children develop confidence, curiosity, independence and a love for learning.",
-    image: "/images/gallery/primary-image.webp",
+    image: "/images/gallery/chess-2.webp",
   },
   {
     id: "secondary",
@@ -42,7 +42,7 @@ export const programs: Program[] = [
     intro: "Placeholder: secondary section text to be provided by the school.",
     subjects: [],
     outcome: "Placeholder.",
-    image: "/images/gallery/secondary-image.webp",
+    image: "/images/gallery/computer-lab.webp",
   },
 ];
 

@@ -39,7 +39,7 @@ export default function AboutPage() {
             </div>
           </div>
           <ImageFrame
-            src="/images/gallery/nalanda-building-2.webp"
+            src="/images/gallery/school-building.webp"
             alt={about.story.imageAlt}
             ratio="4/3"
             priority

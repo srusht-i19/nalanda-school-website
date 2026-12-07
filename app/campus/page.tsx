@@ -6,6 +6,7 @@ import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { campusPage as c } from "@/content/campus-page";
 import { school } from "@/content/school";
+import { CampusPhotos } from "@/components/sections/campus-photos";
 
 export const metadata: Metadata = {
   title: "Campus and facilities",
@@ -70,7 +71,7 @@ export default function CampusPage() {
           ))}
         </ul>
       </Section>
-
+      <CampusPhotos />
       <CtaBand />
     </>
   );

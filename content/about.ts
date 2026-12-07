@@ -12,7 +12,7 @@ export const about = {
       "Located in the heart of the city, FIA – The Nalanda Campus provides a joyful and enriching learning environment where children are encouraged to explore, question, create and grow.",
       "Our approach nurtures the Brain, Body and Soul of every child, with learning that goes beyond the classroom.",
     ],
-    imageAlt: "Placeholder photo: the Nalanda campus",
+    imageAlt: "The Nalanda Campus school building",
   },
   beliefs: {
     eyebrow: "Vision and mission",

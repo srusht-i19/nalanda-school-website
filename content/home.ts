@@ -8,35 +8,34 @@ type WhyCard = {
   alt: string;
 };
 
-// TODO: replace these photos with the new orange-uniform photos
 const whyCards: WhyCard[] = [
   {
     icon: "users",
     title: "Student-centred teaching",
     text: "Learning through exploration, projects and hands-on activities.",
-    image: "/images/gallery/story-telling-group.webp",
-    alt: "Children learning with their teacher",
+    image: "/images/gallery/computer-lab-2.webp",
+    alt: "A teacher guiding students in the computer lab",
   },
   {
     icon: "book",
     title: "Learning for life",
     text: "Six learning domains that build real-world skills.",
-    image: "/images/gallery/photo-26.webp",
-    alt: "Students in the lab",
+    image: "/images/gallery/science-lab-1.webp",
+    alt: "Students using microscopes in the science lab",
   },
   {
     icon: "bot",
     title: "Clubs and skill labs",
     text: "Robotics, pottery, heritage, dance and more.",
-    image: "/images/gallery/ganesh-clay-colourful.webp",
-    alt: "Children at a clay activity",
+    image: "/images/gallery/robotics-2.webp",
+    alt: "Students building with a robotics kit",
   },
   {
     icon: "trophy",
     title: "Sports and fitness",
     text: "Rope Mallakhamb, skating, basketball, cricket and more.",
-    image: "/images/gallery/sports-meet-race.webp",
-    alt: "Children at the sports meet",
+    image: "/images/gallery/sports-basketball.webp",
+    alt: "A student playing basketball",
   },
 ];
 
