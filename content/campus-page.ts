@@ -33,10 +33,10 @@ export const campusPage = {
     title: "Your child's safety comes first.",
     // TODO: replace with the school's real safety measures
     items: [
-      "Placeholder: secure entry and visitor management",
-      "Placeholder: trained and verified staff",
-      "Placeholder: safe pick-up and drop-off procedures",
-      "Placeholder: first-aid and emergency arrangements",
+      "CCTV surveillance on school buses",
+      "A staff member helps children on and off the bus at drop-off",
+      "Photo ID cards for students and staff",
+      "Supervised play and activity areas",
     ],
   },
 };

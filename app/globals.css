@@ -73,7 +73,7 @@
     background: var(--color-surface);
     color: var(--color-ink);
     font-family: var(--font-body);
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.55;
   }
   a {
@@ -91,23 +91,23 @@
     color: var(--color-primary);
   }
   h1 {
-    font-size: 36px;
+    font-size: 30px;
   }
   h2 {
-    font-size: 28px;
+    font-size: 24px;
   }
   h3 {
-    font-size: 20px;
+    font-size: 18px;
   }
   @media (min-width: 900px) {
     h1 {
-      font-size: 56px;
+      font-size: 44px;
     }
     h2 {
-      font-size: 40px;
+      font-size: 32px;
     }
     h3 {
-      font-size: 24px;
+      font-size: 21px;
     }
   }
   :focus-visible {
@@ -246,7 +246,7 @@ header nav a[aria-current="page"] {
 }
 /* Home page: section headings match the hero scale */
 main:has(#home-hero) > section h2 {
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
   line-height: 1.15;
 }
 /* Keyboard focus rings */
@@ -262,4 +262,342 @@ textarea:focus-visible,
 html,
 body {
   overflow-x: clip;
+}
+/* Outlined panel around the content of every section on every page.
+   Skips the first section (the page banner), the home hero and green sections. */
+main
+  > section:not(.bg-primary):not(:first-of-type):not(:has(#home-hero))
+  > div {
+  width: calc(100% - 1.5rem);
+  border: 3px solid #f97316;
+  border-radius: 28px;
+  background: rgb(255 255 255 / 0.7);
+  padding: 1.5rem;
+  box-shadow:
+    0 0 0 6px rgb(21 115 71 / 0.14),
+    0 16px 36px rgb(11 61 38 / 0.1);
+}
+@media (min-width: 900px) {
+  main
+    > section:not(.bg-primary):not(:first-of-type):not(:has(#home-hero))
+    > div {
+    padding: 2.5rem;
+  }
+}
+/* Stops a double frame where you added the earlier .section-frame wrapper */
+main > section > div .section-frame {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+section.py-16 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+@media (min-width: 900px) {
+  section.py-16 {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+}
+html {
+  font-size: 92%;
+}
+section.py-16 {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+@media (min-width: 900px) {
+  section.py-16 {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+}
+/* Outlined panel, used by the Section component */
+.section-frame {
+  border: 3px solid #f97316;
+  border-radius: 28px;
+  background: rgb(255 255 255 / 0.7);
+  padding: 1.5rem;
+  box-shadow:
+    0 0 0 6px rgb(21 115 71 / 0.14),
+    0 16px 36px rgb(11 61 38 / 0.1);
+}
+@media (min-width: 900px) {
+  .section-frame {
+    padding: 2.5rem;
+  }
+}
+/* No second frame inside a frame (for the wrappers added earlier) */
+.section-frame .section-frame {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+/* The page title banner on each page stays unframed */
+main > section:first-of-type > div > .section-frame {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+/* Outlined colour panel for important Home sections */
+.section-frame {
+  border: 3px solid #f97316;
+  border-radius: 28px;
+  background: rgb(255 255 255 / 0.7);
+  padding: 1.5rem;
+  box-shadow:
+    0 0 0 6px rgb(21 115 71 / 0.14),
+    0 16px 36px rgb(11 61 38 / 0.1);
+}
+@media (min-width: 900px) {
+  .section-frame {
+    padding: 2.5rem;
+  }
+}
+/* Admissions band: a floating card, clearly separate from the footer */
+main > section.bg-primary:last-of-type {
+  background: #fdf3dc;
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+}
+main > section.bg-primary:last-of-type > div {
+  width: calc(100% - 1.5rem);
+  background: linear-gradient(135deg, #013c1c, #0f5c35);
+  border: 3px solid #f97316;
+  border-radius: 28px;
+  padding: 1.75rem;
+  box-shadow:
+    0 0 0 6px rgb(249 115 22 / 0.18),
+    0 16px 36px rgb(11 61 38 / 0.25);
+}
+@media (min-width: 900px) {
+  main > section.bg-primary:last-of-type > div {
+    padding: 2.25rem 2.75rem;
+  }
+}
+/* Admissions band: stack the buttons in one aligned column */
+main > section.bg-primary:last-of-type div:has(> a) {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 300px;
+  align-self: center;
+}
+main > section.bg-primary:last-of-type div:has(> a) > a {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+}
+/* Smaller body text on every page */
+.text-lg {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+.text-xl {
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+.text-base {
+  font-size: 0.9rem;
+}
+/* Smaller parent quotes */
+blockquote,
+blockquote p,
+figure > blockquote,
+.rounded-card blockquote {
+  font-size: 0.875rem !important;
+  line-height: 1.6 !important;
+}
+/* ---------- Page banners: only About, Academics, Admissions, Campus, Gallery, Contact ---------- */
+body {
+  --ban-img: url("/images/gallery/school-building.webp");
+}
+body:has(header nav a[aria-current="page"][href^="/academics"]) {
+  --ban-img: url("/images/gallery/computer-lab-2.webp");
+}
+body:has(header nav a[aria-current="page"][href^="/admissions"]) {
+  --ban-img: url("/images/gallery/fruit-break-circle.webp");
+}
+body:has(header nav a[aria-current="page"][href^="/campus"]) {
+  --ban-img: url("/images/gallery/science-lab-1.webp");
+}
+body:has(header nav a[aria-current="page"][href^="/gallery"]) {
+  --ban-img: url("/images/gallery/soul-room-yoga.webp");
+}
+body:has(header nav a[aria-current="page"][href^="/contact"]) {
+  --ban-img: url("/images/gallery/computer-lab.webp");
+}
+
+/* Style A (photo with green fade) for all six pages first */
+body:is(
+    :has(header nav a[aria-current="page"][href^="/about"]),
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/admissions"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/gallery"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      #013c1c 0%,
+      rgb(1 60 28 / 0.92) 42%,
+      rgb(1 60 28 / 0.3) 100%
+    ),
+    var(--ban-img) center 35% / cover;
+  border-bottom: 6px solid #f97316;
+  color: #d7e6dc;
+}
+body:is(
+    :has(header nav a[aria-current="page"][href^="/about"]),
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/admissions"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/gallery"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type
+  > div {
+  position: relative;
+  z-index: 1;
+}
+body:is(
+    :has(header nav a[aria-current="page"][href^="/about"]),
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/admissions"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/gallery"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type
+  h1 {
+  color: #ffffff;
+}
+body:is(
+    :has(header nav a[aria-current="page"][href^="/about"]),
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/admissions"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/gallery"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type
+  p,
+body:is(
+    :has(header nav a[aria-current="page"][href^="/about"]),
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/admissions"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/gallery"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type
+  .text-muted-foreground {
+  color: #d7e6dc;
+}
+body:is(
+    :has(header nav a[aria-current="page"][href^="/about"]),
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/admissions"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/gallery"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type
+  [class*="uppercase"] {
+  color: #fdba74;
+}
+
+/* Style C (green block + diagonal photo) for Academics, Campus, Contact */
+body:is(
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type {
+  background: #013c1c;
+}
+body:is(
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type::before {
+  content: "";
+  display: none;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 48%;
+  background: var(--ban-img) center / cover;
+  clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+body:is(
+    :has(header nav a[aria-current="page"][href^="/academics"]),
+    :has(header nav a[aria-current="page"][href^="/campus"]),
+    :has(header nav a[aria-current="page"][href^="/contact"])
+  )
+  main
+  > section:first-of-type::after {
+  content: "";
+  display: none;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 46%;
+  width: 10px;
+  background: #f97316;
+  transform: skewX(-12deg);
+  transform-origin: top;
+  pointer-events: none;
+}
+@media (min-width: 900px) {
+  body:is(
+      :has(header nav a[aria-current="page"][href^="/academics"]),
+      :has(header nav a[aria-current="page"][href^="/campus"]),
+      :has(header nav a[aria-current="page"][href^="/contact"])
+    )
+    main
+    > section:first-of-type::before,
+  body:is(
+      :has(header nav a[aria-current="page"][href^="/academics"]),
+      :has(header nav a[aria-current="page"][href^="/campus"]),
+      :has(header nav a[aria-current="page"][href^="/contact"])
+    )
+    main
+    > section:first-of-type::after {
+    display: block;
+  }
+  body:is(
+      :has(header nav a[aria-current="page"][href^="/academics"]),
+      :has(header nav a[aria-current="page"][href^="/campus"]),
+      :has(header nav a[aria-current="page"][href^="/contact"])
+    )
+    main
+    > section:first-of-type
+    > div {
+    padding-right: 50%;
+  }
 }

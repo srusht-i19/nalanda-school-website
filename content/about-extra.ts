@@ -53,10 +53,19 @@ export const aboutExtra = {
   recognition: {
     eyebrow: "Recognition",
     title: "Our Recognition",
-    intro: "FIA – The Nalanda Campus has been honoured and awarded for ",
-    award: "Best Philosophy School in Maharashtra through CBSE",
+    intro: "Nalanda Group of Schools, Kolhapur, was honoured with the ",
+    award: "Best Philosophy-Driven School in Maharashtra",
     outro:
-      ", recognising our commitment to the holistic development of every child.",
+      " award for its commitment to the holistic development of every child.",
+    highlights: [
+      "Global Education Excellence Awards 2026",
+      "21 February 2026",
+      "India International Centre, New Delhi",
+      "Organised by My Brand Better",
+    ],
+    image: "/images/gallery/certificate-jpg.webp",
+    imageAlt:
+      "The Best Philosophy-Driven School in Maharashtra trophy and framed certificate from the Global Education Excellence Awards 2026",
     achievements: [] as string[],
   },
 };

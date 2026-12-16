@@ -96,28 +96,6 @@ export function PrePrimary() {
           <Photos items={p.events.items} />
         </Section>
       )}
-
-      {/* Home-school partnership */}
-      <Section tone="white">
-        <SectionHeading
-          eyebrow={p.homeSchool.eyebrow}
-          title={p.homeSchool.title}
-        />
-        <p className="text-muted-foreground mt-4 max-w-[820px] text-lg">
-          {p.homeSchool.lead}
-        </p>
-        <div className="mt-8 grid gap-6 min-[900px]:grid-cols-2">
-          {p.homeSchool.items.map((h) => (
-            <div
-              key={h.title}
-              className="rounded-card border-line bg-surface-2 border p-6"
-            >
-              <h3 className="text-xl">{h.title}</h3>
-              <p className="text-muted-foreground mt-3">{h.text}</p>
-            </div>
-          ))}
-        </div>
-      </Section>
     </>
   );
 }

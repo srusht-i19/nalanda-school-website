@@ -45,16 +45,24 @@ export default function AboutPage() {
             priority
           />
         </div>
-      </Section>{" "}
+      </Section>
       <AboutExtra />
       {/* Principal's message */}
       <Section>
-        <div className="grid items-start gap-10 min-[900px]:grid-cols-[360px_1fr] min-[900px]:gap-14">
-          <ImageFrame
-            alt={`Portrait of ${principal?.name ?? "the principal"}`}
-            src={"/images/gallery/principle.webp"}
-            ratio="3/4"
-          />
+        <div className="grid items-start gap-10 min-[900px]:grid-cols-[500px_1fr] min-[900px]:gap-12">
+          <div>
+            <ImageFrame
+              alt={`Portrait of ${principal?.name ?? "the principal"}`}
+              src={"/images/gallery/principle.webp"}
+              ratio="3/4"
+            />
+            <div className="mt-4 text-center">
+              <p className="font-heading text-primary text-xl font-bold">
+                {principal?.name}
+              </p>
+              <p className="text-muted-foreground text-sm">{principal?.role}</p>
+            </div>
+          </div>
           <div>
             <SectionHeading
               eyebrow={about.principal.eyebrow}
@@ -65,32 +73,8 @@ export default function AboutPage() {
                 <p key={p}>{p}</p>
               ))}
             </div>
-            <p className="text-ink mt-6 font-semibold">{principal?.name}</p>
-            <p className="text-muted-foreground text-sm">{principal?.role}</p>
           </div>
         </div>
-      </Section>
-      {/* Affiliations */}
-      <Section>
-        <SectionHeading
-          eyebrow={about.affiliations.eyebrow}
-          title={about.affiliations.title}
-        />
-        <ul className="mt-10 grid gap-4 min-[640px]:grid-cols-3">
-          {about.affiliations.items.map((a) => (
-            <li
-              key={a.label}
-              className="rounded-card border-line bg-surface-2 border p-6"
-            >
-              <p className="text-muted-foreground text-sm font-semibold tracking-wider uppercase">
-                {a.label}
-              </p>
-              <p className="font-heading text-primary mt-2 text-xl font-bold">
-                {a.value}
-              </p>
-            </li>
-          ))}
-        </ul>
       </Section>
       <CtaBand />
     </>

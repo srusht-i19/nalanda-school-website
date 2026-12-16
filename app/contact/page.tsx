@@ -54,7 +54,7 @@ function socialLinks(): { label: string; href: string }[] {
 export default function ContactPage() {
   const emailHref = `mailto:${school.email}`;
   const social = socialLinks();
-  const cardClass = "rounded-card border border-line bg-surface-2 p-6";
+  const cardClass = "rounded-card border border-line bg-surface-2 p-5";
   const linkClass =
     "font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
 
@@ -70,7 +70,7 @@ export default function ContactPage() {
           eyebrow={c.detailsHeading.eyebrow}
           title={c.detailsHeading.title}
         />
-        <div className="mt-10 grid gap-6 min-[640px]:grid-cols-2 min-[900px]:grid-cols-4">
+        <div className="mt-8 grid items-start gap-5 min-[640px]:grid-cols-2 min-[900px]:grid-cols-3">
           <div className={cardClass}>
             <h3 className="text-lg">Address</h3>
             {lines(school.address, ", ").map((l) => (
@@ -107,7 +107,9 @@ export default function ContactPage() {
                 {l}
               </p>
             ))}
-            <h3 className="mt-5 text-lg">School hours</h3>
+          </div>
+          <div className={cardClass}>
+            <h3 className="text-lg">School hours</h3>
             {lines(school.schoolHours, ": ").map((l) => (
               <p key={l} className="text-muted-foreground mt-2">
                 {l}

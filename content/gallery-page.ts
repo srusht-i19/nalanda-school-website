@@ -116,6 +116,30 @@ export const galleryPage = {
       ratio: "4/3",
       src: `${g}chess-2.webp`,
     },
+    {
+      id: "n13",
+      category: "Campus",
+      caption: "Our philosophy wall",
+      alt: "Two trophies in front of the Journey from Environment to Bliss wall with the owl mascot and Brain, Body and Soul",
+      ratio: "4/3",
+      src: `${g}trophy-wall-bliss.webp`,
+    },
+    {
+      id: "n14",
+      category: "Classroom",
+      caption: "Carrom",
+      alt: "A carrom board on a small table with blue chairs",
+      ratio: "4/3",
+      src: `${g}carrom-new.webp`,
+    },
+    {
+      id: "n15",
+      category: "Campus",
+      caption: "Learning together in the hall",
+      alt: "Students in orange uniforms sitting on the floor watching a presentation under the Our Vision banner",
+      ratio: "3/4",
+      src: `${g}projector-session.webp`,
+    },
 
     // ---- Events kept (orange uniform or no students) ----
     {

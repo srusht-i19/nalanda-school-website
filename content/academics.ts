@@ -70,9 +70,43 @@ export const academics = {
         "Social science",
         "Languages",
       ],
-      approach: "Placeholder: to be confirmed by the school.",
+      approach:
+        "Concept-based teaching, practical demonstrations, regular assessments and guided revision build analytical thinking and independent learning, with remedial support and timely feedback for every student.",
     },
   ],
+  secondary: {
+    eyebrow: "Secondary section",
+    title: "Empowering young minds. Inspiring future leaders.",
+    lead: "Guided by Brain, Body and Soul, our Secondary Section blends academic rigour with experiential learning, co-curricular activities and value-based education.",
+    cards: [
+      {
+        title: "Academic excellence",
+        text: "Concept-based teaching, discussions and regular assessments build clear thinking, with remedial sessions and timely feedback for every learner.",
+      },
+      {
+        title: "Experiential learning",
+        text: "Idol and idea-making, social-awareness posters, the Food Mood healthy-tiffin activity and classroom challenges bring ideas to life.",
+      },
+      {
+        title: "Emotional well-being",
+        text: "Sessions such as Stress Management in School and Everyday Life help students manage pressure and build resilience.",
+      },
+      {
+        title: "Leadership and values",
+        text: "The student council, house activities and school-wide initiatives build teamwork, accountability, empathy and good decision-making.",
+      },
+      {
+        title: "Sports and fitness",
+        text: "Sports Meet 2026–27 opened on 26 October 2026 with a march, torch-bearing ceremony and sports oath.",
+      },
+      {
+        title: "Culture and creativity",
+        text: "Teachers' Day, creative competitions and the Nalanda Raas Mahotsav on 17 October 2026 celebrate our heritage.",
+      },
+    ],
+    tagline:
+      "Learning with Purpose. Growing with Values. Leading with Confidence.",
+  },
   supportHeading: {
     eyebrow: "Assessment and support",
     title: "How we track and support every child.",
@@ -98,15 +132,26 @@ export const academics = {
   },
   // TODO: replace with the real clubs and activities from the school
   beyond: [
-    { title: "Sports", text: "Placeholder: sports and physical education." },
-    { title: "Arts", text: "Placeholder: music, dance and visual arts." },
+    {
+      title: "Sports",
+      text: "Physical education and sports that keep every child active.",
+      image: "/images/gallery/hula-hoop.webp",
+    },
+    {
+      title: "Arts",
+      text: "Drawing, colouring and craft that let children express themselves.",
+      image: "/images/gallery/coloring-board.webp",
+    },
+
     {
       title: "Clubs",
-      text: "Placeholder: clubs and co-curricular activities.",
+      text: "Pottery, carpentry, chess, carrom and more in our clubs and skill lab.",
+      image: "/images/gallery/warli-art.webp",
     },
     {
       title: "Projects",
       text: "Hands-on projects, experiments and real-life experiences.",
+      image: "/images/gallery/robotics-3.webp",
     },
   ],
 };

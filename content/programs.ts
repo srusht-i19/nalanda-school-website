@@ -39,7 +39,8 @@ export const programs: Program[] = [
     label: "Secondary section",
     ages: "Classes to be confirmed",
     title: "Secondary section",
-    intro: "Placeholder: secondary section text to be provided by the school.",
+    intro:
+      "Our Secondary Section blends academic rigour with experiential learning, leadership, sports and culture, guided by Brain, Body and Soul, to shape confident, compassionate and future-ready individuals.",
     subjects: [],
     outcome: "Placeholder.",
     image: "/images/gallery/computer-lab.webp",

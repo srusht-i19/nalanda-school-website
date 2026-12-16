@@ -4,6 +4,7 @@ import { MobileNav } from "@/components/sections/mobile-nav";
 import { Container } from "@/components/ui/container";
 import { LinkButton } from "@/components/ui/link-button";
 import { school } from "@/content/school";
+import { NavLinks } from "@/components/sections/nav-links";
 
 export function Header() {
   return (
@@ -33,11 +34,7 @@ export function Header() {
           aria-label="Main"
           className="hidden items-center gap-6 text-[15px] font-medium lg:flex"
         >
-          {school.nav.map((item) => (
-            <Link key={item.href} href={item.href}>
-              {item.label}
-            </Link>
-          ))}
+          <NavLinks items={school.nav} />
         </nav>
 
         <div className="flex items-center gap-2">

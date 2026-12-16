@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { CtaBand } from "@/components/sections/cta-band";
 import { PageHero } from "@/components/sections/page-hero";
 import { Section } from "@/components/ui/section";
+import { ImageFrame } from "@/components/ui/image-frame";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { academics } from "@/content/academics";
@@ -86,26 +87,27 @@ export default function AcademicsPage() {
           ))}
         </Tabs>
       </Section>
-
-      {/* Assessment / languages / support */}
-      <Section>
+      {/* Secondary section */}
+      <Section tone="surface">
         <SectionHeading
-          eyebrow={academics.supportHeading.eyebrow}
-          title={academics.supportHeading.title}
+          eyebrow={academics.secondary.eyebrow}
+          title={academics.secondary.title}
         />
-        <div className="mt-10 grid gap-6 min-[900px]:grid-cols-3">
-          {academics.support.map((c) => (
-            <div
-              key={c.title}
-              className="rounded-card border-line bg-surface-2 border p-6"
-            >
+        <p className="text-muted-foreground mt-3 max-w-[680px] text-sm">
+          {academics.secondary.lead}
+        </p>
+        <div className="mt-10 grid gap-6 min-[640px]:grid-cols-2 min-[900px]:grid-cols-3">
+          {academics.secondary.cards.map((c) => (
+            <div key={c.title} className="rounded-card bg-surface-2 p-6">
               <h3 className="text-xl">{c.title}</h3>
-              <p className="text-muted-foreground mt-3">{c.text}</p>
+              <p className="text-muted-foreground mt-3 text-[15px]">{c.text}</p>
             </div>
           ))}
         </div>
+        <p className="text-primary mt-8 font-semibold">
+          {academics.secondary.tagline}
+        </p>
       </Section>
-
       {/* Beyond academics */}
       <Section tone="white">
         <SectionHeading
@@ -115,8 +117,13 @@ export default function AcademicsPage() {
         <div className="mt-10 grid gap-6 min-[640px]:grid-cols-2 min-[900px]:grid-cols-4">
           {academics.beyond.map((b) => (
             <div key={b.title} className="rounded-card bg-surface p-6">
-              <h3 className="text-xl">{b.title}</h3>
-              <p className="text-muted-foreground mt-3 text-[15px]">{b.text}</p>
+              {b.image && (
+                <div className="mb-4">
+                  <ImageFrame src={b.image} alt={b.title} ratio="4/3" />
+                </div>
+              )}
+              <h3 className="text-base">{b.title}</h3>
+              <p className="text-muted-foreground text-sm] mt-2">{b.text}</p>
             </div>
           ))}
         </div>

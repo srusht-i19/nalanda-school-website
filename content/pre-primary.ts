@@ -7,8 +7,12 @@ export const prePrimary = {
     text: "Every day follows a joyful rhythm of free play, a fruit break, meditation and positive affirmations. These simple routines build independence, calm and confidence in young learners.",
     items: [
       { label: "Free Play", image: "" },
-      { label: "Fruit Break", image: "" },
-      { label: "Meditation", image: "" },
+      { label: "Fruit Break", image: "/images/gallery/fruit-break-4.webp" },
+      {
+        label: "Circle Time",
+        image: "/images/gallery/fruit-break-circle.webp",
+      },
+      { label: "Meditation", image: "/images/gallery/meditation-3.webp" },
       { label: "Affirmation", image: "" },
     ],
   },
@@ -45,7 +49,12 @@ export const prePrimary = {
     // TODO: confirm with the school that it may name Sporty Beans
     text: "Children build strength, coordination and teamwork through sports, dance and active outdoor play. Our Sporty Beans programme introduces the fundamentals of popular ball sports in a fun, non-competitive way.",
     items: [
-      { label: "Sports", image: "" },
+      { label: "Sports", image: "/images/gallery/hula-hoop.webp" },
+      { label: "Yoga and stretching", image: "/images/gallery/yoga-4.webp" },
+      {
+        label: "Sports Meet",
+        image: "/images/gallery/sport-day-inaguration-5.webp",
+      },
       { label: "Sporty Beans", image: "" },
       { label: "Rope Mallakhamb", image: "" },
     ],

@@ -58,7 +58,7 @@ export function AboutExtra() {
             <ul className="mt-6 space-y-3">
               {x.philosophy.pillars.map((p) => (
                 <li key={p.title} className="text-lg">
-                  <strong className="text-primary">{p.title}</strong> —{" "}
+                  <strong className="text-primary">{p.title}</strong> -{" "}
                   {p.tagline}
                 </li>
               ))}
@@ -78,24 +78,43 @@ export function AboutExtra() {
 
       {/* Recognition */}
       <Section>
-        <SectionHeading
-          eyebrow={x.recognition.eyebrow}
-          title={x.recognition.title}
-        />
-        <p className="text-muted-foreground mt-6 max-w-[820px] text-lg">
-          {x.recognition.intro}
-          <strong className="text-ink">{x.recognition.award}</strong>
-          {x.recognition.outro}
-        </p>
-        {x.recognition.achievements.length > 0 && (
-          <ul className="mt-6 grid gap-3 min-[640px]:grid-cols-2">
-            {x.recognition.achievements.map((a) => (
-              <li key={a} className={card}>
-                {a}
-              </li>
-            ))}
-          </ul>
-        )}
+        <div className="grid items-center gap-8 min-[900px]:grid-cols-[1fr_230px]">
+          <div>
+            <SectionHeading
+              eyebrow={x.recognition.eyebrow}
+              title={x.recognition.title}
+            />
+            <p className="text-muted-foreground mt-4 text-base">
+              {x.recognition.intro}
+              <strong className="text-ink">{x.recognition.award}</strong>
+              {x.recognition.outro}
+            </p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {x.recognition.highlights.map((h) => (
+                <li
+                  key={h}
+                  className="text-primary rounded-full border border-orange-300 bg-orange-50 px-3 py-1 text-xs font-semibold"
+                >
+                  {h}
+                </li>
+              ))}
+            </ul>
+            {x.recognition.achievements.length > 0 && (
+              <ul className="mt-5 grid gap-3 min-[640px]:grid-cols-2">
+                {x.recognition.achievements.map((a) => (
+                  <li key={a} className={card}>
+                    {a}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+          <ImageFrame
+            src={x.recognition.image}
+            alt={x.recognition.imageAlt}
+            ratio="3/4"
+          />
+        </div>
       </Section>
     </>
   );

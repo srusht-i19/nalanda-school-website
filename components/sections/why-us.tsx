@@ -5,6 +5,7 @@ import { home } from "@/content/home";
 
 export function WhyUs() {
   const { whyUs } = home;
+
   return (
     <Section>
       <SectionHeading eyebrow={whyUs.eyebrow} title={whyUs.title} />

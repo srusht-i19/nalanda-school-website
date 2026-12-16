@@ -38,12 +38,12 @@ export const school = {
     },
   ],
   nav: [
+    { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Academics", href: "/academics" },
     { label: "Admissions", href: "/admissions" },
     { label: "Campus", href: "/campus" },
     { label: "Gallery", href: "/gallery" },
-    { label: "News", href: "/news" },
     { label: "Contact", href: "/contact" },
   ],
 };
