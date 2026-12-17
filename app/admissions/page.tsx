@@ -38,16 +38,6 @@ export default function AdmissionsPage() {
           </div>
         </div>
       </Section>
-      {/* Open banner */}
-      <section className="pb-4">
-        <div className="mx-auto max-w-[1200px] px-4 min-[900px]:px-6">
-          <div className="rounded-card bg-primary text-on-primary-muted px-6 py-5">
-            <p className="font-heading text-xl font-bold text-white">
-              Admissions for {school.session} are open.
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* 4 steps */}
       <Section>
