@@ -9,8 +9,8 @@ export const prePrimary = {
       { label: "Free Play", image: "" },
       { label: "Fruit Break", image: "/images/gallery/fruit-break-4.webp" },
       {
-        label: "Circle Time",
-        image: "/images/gallery/fruit-break-circle.webp",
+        label: "play Time",
+        image: "/images/gallery/hula-hoop.webp",
       },
       { label: "Meditation", image: "/images/gallery/meditation-3.webp" },
       { label: "Affirmation", image: "" },

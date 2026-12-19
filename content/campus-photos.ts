@@ -55,9 +55,8 @@ export const campusPhotos: PhotoGroup[] = [
     title: "Fruit Break, Free Play and Circle Time",
     items: [
       { label: "Fruit break", image: `${g}fruit-break-4.webp` },
-      { label: "Fruit break circle", image: `${g}fruit-break-circle.webp` },
       { label: "Assembly hall", image: `${g}assembly-hall.webp` },
-      { label: "Free play", image: "" },
+      { label: "Free play", image: `${g}hula-hoop.webp` },
       { label: "Circle time", image: "" },
     ],
   },

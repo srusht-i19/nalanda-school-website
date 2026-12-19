@@ -45,9 +45,9 @@ export const home = {
     title: "Little Learners, Big Dreams, Global Citizens!",
     lead: "A joyful and enriching learning environment where children are encouraged to explore, question, create and grow.",
     check: "Nurturing the Brain. Strengthening the Body. Inspiring the Soul.",
-    image: "/images/hero.webp",
+    image: "/images/owl-kosha.jpg",
     imageAlt:
-      "Nalanda's owl mascot dressed as a scholar, holding a book and a peacock feather",
+      "Nalanda's owl mascot at the centre of the Brain, Body and Soul and five Kosha framework",
   },
   // TODO: replace with years, students, teacher ratio and results once the school sends them
   stats: [

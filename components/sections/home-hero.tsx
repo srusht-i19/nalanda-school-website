@@ -4,9 +4,9 @@ import { ImageFrame } from "@/components/ui/image-frame";
 import { home } from "@/content/home";
 
 const pillars = [
-  { title: "Brain", text: "Curious minds, from academics to robotics" },
-  { title: "Body", text: "Sports, dance and healthy habits" },
-  { title: "Soul", text: "Yoga, meditation and strong values" },
+  { title: "Brain", text: "Mind & Intellect" },
+  { title: "Body", text: "Health & Energy" },
+  { title: "Soul", text: "Heart & Spirit" },
 ];
 
 export function HomeHero() {
@@ -51,7 +51,7 @@ export function HomeHero() {
           <div className="mx-auto w-full max-w-[300px] min-[900px]:max-w-[400px]">
             <div
               data-hero-mascot
-              className="relative aspect-square rounded-full bg-[#fdf3dc] p-6 shadow-xl ring-8 ring-white/20"
+              className="relative aspect-square overflow-hidden rounded-3xl bg-white p-2 shadow-xl ring-8 ring-white/20"
             >
               <ImageFrame
                 src={hero.image}
