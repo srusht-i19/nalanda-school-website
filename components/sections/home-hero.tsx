@@ -3,16 +3,10 @@ import { Container } from "@/components/ui/container";
 import { ImageFrame } from "@/components/ui/image-frame";
 import { home } from "@/content/home";
 
-const pillars = [
-  { title: "Brain", text: "Mind & Intellect" },
-  { title: "Body", text: "Health & Energy" },
-  { title: "Soul", text: "Heart & Spirit" },
-];
-
 export function HomeHero() {
   const { hero } = home;
   return (
-    <section className="relative mb-12 overflow-hidden bg-gradient-to-br from-[#0b3d26] via-[#0f5233] to-[#157347] py-14 text-white min-[900px]:mb-16 min-[900px]:py-20">
+    <section className="relative mb-12 overflow-hidden bg-gradient-to-br from-[#0b3d26] via-[#0f5233] to-[#157347] py-8 text-white min-[900px]:mb-12 min-[900px]:py-8">
       {/* decorative glows */}
       <div
         aria-hidden="true"
@@ -24,7 +18,7 @@ export function HomeHero() {
       />
 
       <Container className="relative">
-        <div className="grid items-center gap-10 min-[900px]:grid-cols-[1.2fr_1fr] min-[900px]:gap-12">
+        <div className="grid items-center gap-10 min-[900px]:grid-cols-[1fr_1fr] min-[900px]:gap-6">
           <div className="flex flex-col gap-6">
             <p className="w-fit rounded-full bg-white/15 px-4 py-1.5 text-[13px] font-semibold tracking-[0.1em] text-orange-200 uppercase">
               {hero.eyebrow}
@@ -47,8 +41,8 @@ export function HomeHero() {
             </div>
           </div>
 
-          {/* full mascot inside a cream circle */}
-          <div className="mx-auto w-full max-w-[300px] min-[900px]:max-w-[560px]">
+          {/* Brain, Body and Soul diagram, transparent background */}
+          <div className="mx-auto w-full max-w-[360px] min-[900px]:max-w-[560px]">
             <div data-hero-mascot className="relative aspect-square">
               <ImageFrame
                 src={hero.image}
@@ -60,18 +54,6 @@ export function HomeHero() {
               />
             </div>
           </div>
-        </div>
-
-        <div className="mt-10 grid gap-3 min-[700px]:grid-cols-3">
-          {pillars.map((p) => (
-            <div
-              key={p.title}
-              className="rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-sm"
-            >
-              <p className="text-xl font-semibold text-orange-200">{p.title}</p>
-              <p className="mt-1 text-sm text-white/90">{p.text}</p>
-            </div>
-          ))}
         </div>
       </Container>
     </section>
