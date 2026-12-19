@@ -6,7 +6,7 @@ import { home } from "@/content/home";
 export function HomeHero() {
   const { hero } = home;
   return (
-    <section className="relative mb-12 overflow-hidden bg-gradient-to-br from-[#0b3d26] via-[#0f5233] to-[#157347] py-8 text-white min-[900px]:mb-12 min-[900px]:py-8">
+    <section className="relative overflow-hidden bg-gradient-to-br from-[#0b3d26] via-[#0f5233] to-[#157347] py-8 text-white min-[900px]:py-8">
       {/* decorative glows */}
       <div
         aria-hidden="true"
