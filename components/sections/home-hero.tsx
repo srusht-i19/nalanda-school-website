@@ -48,11 +48,8 @@ export function HomeHero() {
           </div>
 
           {/* full mascot inside a cream circle */}
-          <div className="mx-auto w-full max-w-[300px] min-[900px]:max-w-[400px]">
-            <div
-              data-hero-mascot
-              className="relative aspect-square overflow-hidden rounded-3xl bg-white p-2 shadow-xl ring-8 ring-white/20"
-            >
+          <div className="mx-auto w-full max-w-[300px] min-[900px]:max-w-[560px]">
+            <div data-hero-mascot className="relative aspect-square">
               <ImageFrame
                 src={hero.image}
                 alt={hero.imageAlt}
