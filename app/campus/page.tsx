@@ -11,7 +11,7 @@ import { CampusPhotos } from "@/components/sections/campus-photos";
 export const metadata: Metadata = {
   title: "Campus and facilities",
   alternates: { canonical: "/campus" },
-  description: `Classrooms, labs, library, sports and safety at ${school.fullName}.`,
+  description: `Classrooms, labs, library, sports and safety at ${school.fullName}, a CBSE school campus in Kolhapur.`,
 };
 
 export default function CampusPage() {

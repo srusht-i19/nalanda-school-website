@@ -13,7 +13,7 @@ import { prePrimary } from "@/content/pre-primary";
 export const metadata: Metadata = {
   title: "Academics",
   alternates: { canonical: "/academics" },
-  description: `Curriculum, learning stages and assessment at ${school.fullName}.`,
+  description: `CBSE curriculum, learning stages and assessment at ${school.fullName}, Kolhapur: Pre-Primary, Primary, Middle and Secondary.`,
 };
 
 export default function AcademicsPage() {

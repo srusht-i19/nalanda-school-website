@@ -12,7 +12,7 @@ import { AboutExtra } from "@/components/sections/about-extra";
 export const metadata: Metadata = {
   alternates: { canonical: "/about" },
   title: "About us",
-  description: `About ${school.fullName}: our story, vision, mission and leadership.`,
+  description: `About ${school.fullName}, a CBSE school in Kolhapur: our story, vision, mission, Brain-Body-Soul philosophy and principal's message.`,
 };
 
 export default function AboutPage() {

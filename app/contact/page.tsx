@@ -10,7 +10,7 @@ import { Branches } from "@/components/sections/branches";
 export const metadata: Metadata = {
   title: "Contact us",
   alternates: { canonical: "/contact" },
-  description: `Address, phone, email, office hours and enquiry form of ${school.fullName}.`,
+  description: `Address, phone, email and office hours of ${school.fullName}, Zilla Parishad Road, Nagala Park, Kolhapur. Send an admission enquiry online.`,
 };
 
 // Turns a string, a list, or an object of text into readable lines.

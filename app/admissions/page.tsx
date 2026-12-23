@@ -15,7 +15,7 @@ import { school } from "@/content/school";
 export const metadata: Metadata = {
   title: "Admissions",
   alternates: { canonical: "/admissions" },
-  description: `Admissions for ${school.session} at ${school.fullName}: process, eligibility, documents and enquiry form.`,
+  description: `Admissions for ${school.session} at ${school.fullName}, Kolhapur: process, eligibility, documents and online enquiry form.`,
 };
 
 export default function AdmissionsPage() {
