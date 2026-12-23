@@ -10,7 +10,6 @@ const pages = [
   "/admissions",
   "/campus",
   "/gallery",
-  "/news",
   "/contact",
 ];
 

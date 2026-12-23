@@ -126,29 +126,15 @@ export function EnquiryForm({
       setStatus("success");
       return;
     }
-    const key = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
-    if (!key) {
-      setStatus("error");
-      return;
-    }
     setStatus("sending");
     try {
-      const res = await fetch("https://api.web3forms.com/submit", {
+      const res = await fetch("/api/enquiry", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          access_key: key,
-          subject: `New ${isAdmission ? "admission enquiry" : "contact message"} from ${school.name} website (${source})`,
-          from_name: school.name,
-          source,
-          ...fields,
-        }),
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ variant, source, ...fields }),
       });
       const data = await res.json();
-      if (data.success) {
+      if (data.ok) {
         setStatus("success");
         reset();
       } else {
