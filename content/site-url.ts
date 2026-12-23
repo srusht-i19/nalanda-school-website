@@ -1,2 +1,2 @@
-// Change this once when the real domain is ready
-export const siteUrl = "https://nalanda-campusdemo.netlify.app";
+// The live domain of the school website
+export const siteUrl = "https://thenalandaschool.com";
